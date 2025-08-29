@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Page</title>
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@900&family=Open+Sans:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/variables.css">
+    <link rel="stylesheet" href="assets/css/elements.css">
+    <link rel="stylesheet" href="assets/css/classes.css">
+    <link rel="stylesheet" href="assets/css/menu.css">
+    <link rel="stylesheet" href="assets/css/styles.css">                   
+</head>
+
+<body>
+
+    <input id="close-menu" class="close-menu" type="checkbox" aria-label="Close menu" role="button">
+    <label class="close-menu-label" for="close-menu" title="close menu"></label>
+    <aside class="menu white-bg">
+        <div class="main-content menu-content">
+            <h1 onclick="getElementById('close-menu').checked = false;">
+                <a href="#home">NEXORA TECH</a>
+            </h1>
+
+            <nav>
+                <ul onclick="getElementById('close-menu').checked = false;">
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#visao">Visão</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#pilares">Pilares</a></li>
+                    <li><a href="#planos">Planos</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </aside>
+
+    <div class="menu-spacing"></div>
+
+    <section id="home" class="intro main-bg section">
+        <div class="main-content intro-content">
+            <div class="intro-text-content">
+                <h2>Proteja. Automatize. Evolua.</h2>
+                <p>A Nexora Tech é uma empresa inovadora especializada em soluções de tecnologia da informação voltadas
+                    para cibersegurança inteligente, infraestrutura em nuvem e automação de processos com IA generativa.
+                    Nosso foco é ajudar empresas a prever, proteger e evoluir seus ambientes digitais, oferecendo
+                    plataformas que combinam segurança proativa, cloud computing escalável e sistemas de inteligência
+                    artificial capazes de otimizar processos internos, reduzir custos e acelerar a inovação.</p>
+            </div>
+            <div class="intro-img">
+                <img src="assets/img/javascript.svg" alt="Logo de HTML, CSS e JS.">
+            </div>
+        </div>
+    </section>
+
+    <section id="sobre" class="white-bg section">
+        <div class="main-content top3-content">
+            <h2>Sobre nós</h2>
+            <p>Na Nexora Tech, somos movidos por um propósito claro: proteger, automatizar e impulsionar a evolução digital
+                das empresas no mundo moderno. Atuamos como um parceiro estratégico para organizações que buscam não
+                apenas soluções de tecnologia, mas uma transformação verdadeira e inteligente de seus ambientes
+                digitais.</p>
+            <p>Especialistas em cibersegurança inteligente, computação em nuvem e automação com inteligência artificial,
+                oferecemos soluções que unem inovação, segurança e eficiência para garantir que nossos clientes operem
+                com máxima performance e total proteção contra as ameaças cibernéticas em constante evolução.</p>
+            <p>Nosso diferencial está na capacidade de entender profundamente o negócio de cada cliente e entregar
+                tecnologia de forma personalizada, com foco em resultados concretos. Acreditamos que a tecnologia deve
+                ser um agente facilitador da transformação, não uma barreira. Por isso, nossas soluções são pensadas
+                para serem simples de integrar, seguras por natureza e flexíveis para crescer junto com você.</p>
+        </div>
+    </section>
+
+
+    <section id="visao" class="grid-one main-bg section">
+        <div class="main-content grid-one-content">
+            <h2 class="grid-main-heading">O Futuro da Nexora Tech</h2>
+            <p class="grid-description">Visões para o futuro da empresa.</p>
+
+            <div class="grid">
+                <article>
+                    <h3> Expansão no mercado nacional e internacional</h3>
+                    <p>A Nexora Tech tem potencial para se consolidar como uma referência no mercado de TI, especialmente nas áreas de cibersegurança, nuvem e automação com IA. A expectativa é que, com o crescimento de sua base de clientes e reputação, a empresa amplie suas operações para atender não só o mercado nacional, mas também empresas de médio e grande porte em outros países da América Latina e Europa.</p>
+                </article>
+                <article>
+                    <h3>soluções próprias e inovadoras</h3>
+                    <p>Além de prestar serviços, a Nex Tech poderá investir em desenvolver produtos próprios, como plataformas SaaS de segurança, ferramentas de automação inteligente e soluções de IA customizadas. Isso ampliaria seu portfólio e geraria novas fontes de receita, fortalecendo sua posição no setor de tecnologia.</p>
+                </article>
+                <article>
+                    <h3>Reconhecimento</h3>
+                    <p>Além de prestar serviços, a Nex Tech poderá investir em desenvolver produtos próprios, como plataformas SaaS de segurança, ferramentas de automação inteligente e soluções de IA customizadas. Isso ampliaria seu portfólio e geraria novas fontes de receita, fortalecendo sua posição no setor de tecnologia.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="grid-one white-bg section">
+        <div class="main-content grid-one-content">
+            <h2 class="grid-main-heading">Gallery</h2>
+            <p class="grid-description">Imagens padrões que todo profissional em T.I irá ver em algum momento.</p>
+
+            <div class="grid">
+                <div class="gallery-img">
+                    <img src="assets/img/codando.png" alt="imagem sobre TI" />
+                </div>
+                <div class="gallery-img">
+                    <img src="assets/img/caboderede.png" alt="imagem sobre TI" />
+                </div>
+                <div class="gallery-img">
+                    <img src="assets/img/ciber.png" alt="imagem sobre TI" />
+                </div>
+                <div class="gallery-img">
+                    <img src="assets/img/engrenagem-removebg-preview.png" alt="imagem sobre TI" />
+                </div>
+                <div class="gallery-img">
+                    <img src="assets/img/tiazul.avif" alt="imagem sobre TI" />
+                </div>
+                <div class="gallery-img">
+                    <img src="assets/img/progamador-removebg-preview.png" alt="imagem sobre TI" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <section id="pilares" class="grid-one main-bg section">
+        <div class="main-content grid-one-content">
+            <h2 class="grid-main-heading">Pilares</h2>
+            <p class="grid-description">Pilares principais da nossa empresa.</p>
+
+            <div class="grid">
+                <article>
+                    <h3>Cibersegurança Inteligente</h3>
+                    <p>Na Nexora Tech, a segurança digital é tratada como prioridade absoluta. Nosso primeiro pilar,
+                        Cibersegurança Inteligente, foi criado para proteger empresas contra as ameaças cibernéticas
+                        mais sofisticadas do mercado atual. Trabalhamos com tecnologias avançadas, análises preditivas e
+                        monitoramento contínuo para identificar e neutralizar vulnerabilidades antes que elas se tornem
+                        um problema.
+
+                        Oferecemos uma gama completa de serviços que vai desde a gestão de riscos e vulnerabilidades,
+                        compliance com normas (como LGPD e ISO 27001), até respostas rápidas a incidentes de segurança e
+                        proteção de aplicações e APIs. Nosso objetivo é garantir que sua empresa possa crescer e inovar
+                        com a certeza de que seus ativos digitais estão sempre seguros.</p>
+                </article>
+                <article>
+                    <h3>Infraestrutura em Nuvem Escalável</h3>
+                    <p>O segundo pilar da Nexora Tech é a construção de Infraestruturas em Nuvem modernas, flexíveis e
+                        seguras, capazes de acompanhar a velocidade com que o seu negócio cresce. Apoiamos nossos
+                        clientes desde a migração inicial até a gestão e otimização contínua de ambientes em nuvens
+                        públicas, privadas ou híbridas.
+
+                        Oferecemos soluções que garantem alta disponibilidade, segurança de dados e otimização de
+                        custos, utilizando as melhores plataformas do mercado, como AWS, Azure e Google Cloud. Também
+                        cuidamos da implementação de estratégias robustas de backup, recuperação de desastres e
+                        arquitetura escalável, assegurando que seus sistemas estejam sempre preparados para novos
+                        desafios.</p>
+                </article>
+                <article>
+                    <h3>Automação e Inteligência Artificial</h3>
+                    <p>Nosso terceiro pilar é dedicado a trazer mais eficiência, agilidade e inteligência para os
+                        processos empresariais por meio da Automação e da Inteligência Artificial. A Nexora Tech desenvolve
+                        soluções que automatizam tarefas repetitivas, integram sistemas e utilizam IA generativa e
+                        machine learning para transformar dados em decisões estratégicas.
+
+                        Implantamos tecnologias como RPA (Robotic Process Automation), chatbots inteligentes, sistemas
+                        de análise preditiva, dashboards interativos e integrações automatizadas, sempre buscando
+                        reduzir custos operacionais, minimizar erros humanos e acelerar a tomada de decisões
+                        estratégicas. Tudo isso para que você possa focar no que realmente importa: fazer seu negócio
+                        crescer.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="planos" class="white-bg section">
+        <div class="main-content top3-content">
+            <h2>Planos</h2>
+            <p>Cada plano foi criado para facilitar sua jornada de transformação digital, permitindo que você escolha
+                entre opções mais enxutas para começar ou soluções robustas e escaláveis para empresas que buscam
+                performance, proteção e inovação.</p>
+            <p>Tecnologia sob medida para cada fase do seu crescimento.
+                Escolha seu plano, simplifique processos e foque no que realmente importa: fazer seu negócio evoluir com
+                segurança e inteligência.</p>
+
+            <div class="responsive-table">
+                <table>
+                    <caption>Plans table</caption>
+
+                    <thead>
+                        <tr>
+                            <th>Plano</th>
+                            <th>Serviços Incluídos</th>
+                            <th>Valor Mensal (R$)</th>
+                            <th>Valor Trimestral (R$)</th>
+                            <th>Valor Anual (R$)</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>Exemplo 1</td>
+                            <td>Exemplo 2</td>
+                            <td>Exemplo 3</td>
+                            <td>Exemplo 4</td>
+                            <td>Exemplo 5</td>
+                        </tr>
+                        <tr>
+                            <td>Exemplo 1</td>
+                            <td>Exemplo 2</td>
+                            <td>Exemplo 3</td>
+                            <td>Exemplo 4</td>
+                            <td>Exemplo 5</td>
+                        </tr>
+                        <tr>
+                            <td>Exemplo 1</td>
+                            <td>Exemplo 2</td>
+                            <td>Exemplo 3</td>
+                            <td>Exemplo 4</td>
+                            <td>Exemplo 5</td>
+                        </tr>
+                    </tbody>
+
+                    <tfoot>
+                        <tr>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                            <td>Exemplos ilustrativos</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="intro main-bg section">
+        <div class="main-content intro-content">
+            <div class="intro-text-content">
+                <h2>Entre em contato</h2>
+                <p>Entrar em contato com a Nexora Tech é o primeiro passo para transformar a forma como sua empresa lida com tecnologia, segurança e inovação. Somos especialistas em criar soluções sob medida para proteger, otimizar e impulsionar o crescimento do seu negócio.</p>
+            </div>
+            <div class="intro-img">
+                <img src="assets/img/contato-img-principal-removebg-preview.png" alt="img de contato">
+            </div>
+            <div class="contact-form">
+                <fieldset class="form-grid">
+                    <legend>Contact me</legend>
+
+                    <div class="form-group">
+                        <label for="first-name">First name</label>
+                        <input type="text" name="first-name" id="first-name" placeholder="Your name">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="last-name">last name</label>
+                        <input type="text" name="last-name" id="last-name" placeholder="Your last name">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">E-mail</label>
+                        <input type="email" name="email" id="email" placeholder="Your e-mail">
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label for="message">Message</label>
+                        <textarea name="message" id="message" cols="30" rows="10" placeholder="Your message"></textarea>
+                    </div>
+
+                    <div class="form-group full-width">
+                        <button type="submit">Send message</button>
+                    </div>
+                </fieldset>
+            </div>
+        </div>
+    </section>
+
+
+    <footer id="footer" class="footer white-bg">
+        <p><a rel="nofollow" target="_blank" href="https://github.com/VitorAraujo21">Feito por Vitor Araujo</a></p>
+    </footer>
+
+    <a class="back-to-top" href="#">➤</a>
+</body>
+
+</html>
